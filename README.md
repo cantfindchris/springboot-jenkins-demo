@@ -475,10 +475,3 @@ Automated Maven tests are skipped during the build.
 Application functionality and database connectivity
 are verified manually through the webapp endpoints.
 
-## Conclusion
-
-This project demonstrates source code management,
-automated application builds, artifact management,
-containerization, Kubernetes deployments, persistent
-storage, service communication, database connectivity,
-and automated infrastructure deployment.
